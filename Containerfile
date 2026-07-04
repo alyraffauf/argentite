@@ -9,7 +9,7 @@ ARG BREW_IMAGE="ghcr.io/ublue-os/brew:latest"
 # SHA pinning enables Renovate to automatically update dependencies
 # See: https://docs.renovatebot.com/docker/#digest-pinning
 
-ARG BASE_IMAGE_SHA="sha256:b19719ceadea26f62ff0d14087122cb97ad4487069f8480a851e03a46907133e"
+ARG BASE_IMAGE_SHA="sha256:d3854931e3a59f5a60e3a155aaec34fbe1331f907bde64f78b4118f2b3968c9e"
 ARG BREW_IMAGE_SHA="sha256:4ebbef6de3b3cb3776dce46a03e0e9619499a07a4992503546d06f724d8ee039"
 
 ###############################################################################
